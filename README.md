@@ -55,7 +55,7 @@ AIにこのプロジェクト一式を渡す場合は、最初に `START_HERE_FO
 この項目は全材料を自動表示せず、`app-config.json` の `filters.ingredient` で主要食材だけを管理します。
 
 ## 登録レシピ数
-現在112件。
+現在115件。
 
 ## 現在の検索項目
 - 使う食材
@@ -71,3 +71,9 @@ GitHub push workflow test build. Recipe content remains at 109 recipes; a small 
 
 ## Build v29
 112 recipes. Added 至高の天津飯、煮込みハンバーグ（牛ひき肉450g版）、世界チャンピオンのキノコパスタ。検索画面の「条件をリセット」ボタンを削除。
+
+## Build v30
+検索画面のタイプ1・タイプ2・タイプ3の配置を統一。タイプ2だけ下にずれていた余分な上マージンを削除し、各セレクトの幅・開始位置を揃えた。
+
+## Build v31
+115 recipes. Added 極【ポテトフライ】いつもより美味しく♡、海老麺、酔いどれ蒸し鶏。
