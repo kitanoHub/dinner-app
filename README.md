@@ -55,7 +55,7 @@ AIにこのプロジェクト一式を渡す場合は、最初に `START_HERE_FO
 この項目は全材料を自動表示せず、`app-config.json` の `filters.ingredient` で主要食材だけを管理します。
 
 ## 登録レシピ数
-現在115件。
+現在122件。
 
 ## 現在の検索項目
 - 使う食材
@@ -77,3 +77,6 @@ GitHub push workflow test build. Recipe content remains at 109 recipes; a small 
 
 ## Build v31
 115 recipes. Added 極【ポテトフライ】いつもより美味しく♡、海老麺、酔いどれ蒸し鶏。
+
+## Build v32
+122 recipes. Added 7 recipes and updated アーモンドロールちぎりパン to 20cm square-pan version.
